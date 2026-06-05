@@ -1,6 +1,6 @@
 # SiteForge AI
 
-AI website builder. User describes a site → Claude generates it → download the HTML.
+AI website builder. User describes a site → AI generates it → download the HTML.
 
 ## Setup
 
